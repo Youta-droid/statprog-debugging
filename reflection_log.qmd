@@ -1,0 +1,29 @@
+---
+title: "reflection log"
+author: "Eya"
+---
+
+I am still trying to figure out what all this is about. 
+
+I am learning Quarto.
+
+```{r}
+#| label: penguins-glimpse
+library(palmerpenguins)
+head(penguins)
+```
+
+```{r}
+#| label: fig-penguins
+#| fig-cap: "Bill length vs. depth across penguin species."
+library(ggplot2)
+ggplot(penguins, aes(bill_length_mm, bill_depth_mm, colour = species)) +
+  geom_point()
+```
+
+
+```{r}
+#| label: the massprduction percentage
+#| fig-cap: "please pay attention to this one detail"
+lbrary 
+---
